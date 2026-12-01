@@ -21,9 +21,9 @@ path = "src/main.rs"
 
 [dependencies]
 gpui = "0.2.2"
-rodio = { version = "0.22", default-features = false, features = ["playback", "symphonia-all"] }
+rodio = { version = "0.23", default-features = false, features = ["playback", "symphonia-all"] }
 lofty = "0.25"
-rusqlite = { version = "0.40", features = ["bundled"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 dirs = "7"
@@ -35,10 +35,10 @@ sys-locale = "0.3"
 smallvec = "1"
 unicode-segmentation = "1"
 # Google Cast: discovery, Cast V2 over TLS, MP3 relay over HTTP.
-mdns-sd = "0.21"
+mdns-sd = "0.22"
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
 rustls-pki-types = "1"
-mp3lame-encoder = "0.2"
+mp3lame-encoder = "0.3"
 tiny_http = "0.12"
 fono8-ytm-core = { path = "ytm-core" }
 # YouTube Music thumbnails, Spotify Web API
